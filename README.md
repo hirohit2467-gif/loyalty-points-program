@@ -167,4 +167,5 @@ For questions or suggestions, please open an issue in the repository.
 
 ---
 ## Contract Details
-**Built with ❤️ using Soroban SDK on Stellar**
+
+![Loyalty Points Banner](contract.png)
